@@ -9,7 +9,7 @@ DESIGN: DARK ENGINEERING / BLUE ACCENTS
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Engineering+Scalable+Web+Applications;Building+Real-Time+Systems+%26+APIs;React+%7C+Node.js+%7C+TypeScript;Turning+Ideas+Into+Digital+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Engineering+Scalable+Web+Applications;Building+Real-Time+Systems+%26+APIs;React+%7C+Node.js+%7C+Python;Turning+Ideas+Into+Digital+Products" />
 
 <br/>
 
@@ -19,7 +19,7 @@ DESIGN: DARK ENGINEERING / BLUE ACCENTS
 
 <br/>
 
-<img align="right" width="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2510subham&layout=donut&theme=transparent&hide_border=true&title_color=60A5FA&text_color=C9D1D9" />
+<!-- <img align="right" width="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2510subham&layout=donut&theme=transparent&hide_border=true&title_color=60A5FA&text_color=C9D1D9" /> -->
 
 I'm Subham Agarwal, a Software Engineer passionate about building scalable applications, reliable backend systems, and meaningful digital experiences.
 
@@ -67,13 +67,7 @@ DEVOPS & DEVELOPER TOOLS
 <br/>
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=2510subham&show_icons=true&hide_border=true&bg_color=080B14&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2510subham&layout=compact&hide_border=true&bg_color=080B14&title_color=60A5FA&text_color=C9D1D9" />
-
-<br/><br/>
-
+<br/>
 <img width="75%" src="https://streak-stats.demolab.com?user=2510subham&hide_border=true&background=080B14&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
