@@ -99,7 +99,7 @@ Open to interesting projects, engineering discussions, and opportunities to crea
 
 <br/><br/>
 
-BUILD. LEARN. INNOVATE. REPEAT.
+BUILD. LEARN. GROWTH. INNOVATE. REPEAT.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:102A56,100:080B14&height=110&section=footer" />
 
